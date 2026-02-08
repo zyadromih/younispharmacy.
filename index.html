@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>صيدليات يونس | صحتك أولويتنا</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Quick override to ensure Cairo is used for Arabic text */
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">🏥 صيدليات يونس</h1>
+            <ul>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#features">لماذا نحن</a></li>
+                <!-- Removed Contact Us link as requested -->
+            </ul>
+            <button id="themeToggle" style="background:none;border:none;cursor:pointer;font-size:1.5rem;">🌙</button>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <h2>عنوان الثقة… وراحة بالك قبل أي شيء</h2>
+        <p>
+            صيدلية متكاملة تعمل على مدار 24 ساعة لتوفير الدواء، الرعاية، والاطمئنان في أي وقت.
+        </p>
+        <div class="cta" style="margin-top: 2rem;">
+            <a href="#services" class="btn primary">خدماتنا</a>
+            <a href="#contact" class="btn secondary">تواصل الآن</a>
+        </div>
+    </section>
+
+    <section class="about reveal" id="about">
+        <div class="about-content">
+            <!-- Added the uploaded image here -->
+            <img src="images/pharmacy-poster.jpg" alt="صيدليات يونس - الشيخ زايد" class="pharmacy-image">
+            <div>
+                <h3>من نحن</h3>
+                <p>
+                    في <strong>صيدليات يونس</strong> إحنا مش بنقدّم دواء وبس،
+                    إحنا بنقدّم راحة، أمان، واهتمام حقيقي بصحتك.
+                    موجودين 24 ساعة علشان نكون دايمًا جنبك وقت الحاجة،
+                    بخدمة إنسانية، أدوية أصلية، وتوصيل فوري لحد باب بيتك.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services reveal" id="services">
+        <h3>خدماتنا</h3>
+        <div class="cards">
+            <div class="card">💊 جميع الأدوية المعتمدة</div>
+            <div class="card">🩺 مستلزمات طبية بجودة عالية</div>
+            <div class="card">🧴 مستحضرات العناية والصحة</div>
+            <div class="card">🚚 توصيل فوري 24 ساعة</div>
+        </div>
+    </section>
+
+    <section class="features reveal" id="features">
+        <h3>لماذا تختار صيدليات يونس؟</h3>
+        <ul class="features-list">
+            <li>✔️ توافر دائم حتى في الأوقات الحرجة</li>
+            <li>✔️ سرعة بدون انتظار أو تأخير</li>
+            <li>✔️ أدوية أصلية ومصدر موثوق</li>
+            <li>✔️ تعامل راقي واهتمام حقيقي بالعميل</li>
+            <li>✔️ ثقة مبنية على خدمة مستمرة وجودة ثابتة</li>
+        </ul>
+    </section>
+
+    <section class="objective reveal">
+        <h3>رسالتنا</h3>
+        <p>
+            صحتك هي أولويتنا القصوى، وهدفنا إنك تحس بالأمان والراحة
+            في كل زيارة، وفي كل طلب، وفي أي وقت.
+        </p>
+    </section>
+
+    <section class="contact reveal" id="contact">
+        <h3>تواصل معنا</h3>
+
+        <div class="whatsapp-links">
+            <a href="https://wa.me/201035673167" target="_blank" class="wa-btn" title="تواصل واتساب: 01035673167">
+                <svg viewBox="0 0 24 24" class="wa-icon" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+                <span>01035673167</span>
+            </a>
+            <a href="https://wa.me/201123096985" target="_blank" class="wa-btn" title="تواصل واتساب: 01123096985">
+                <svg viewBox="0 0 24 24" class="wa-icon" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+                <span>01123096985</span>
+            </a>
+        </div>
+
+        <div class="address-box">
+            <span class="address-title">📍 عنوان الصيدلية</span>
+            <p class="address-text">الشيخ زايد – الحي الثالث عشر – مجاورة أولى – قطعة 29</p>
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/17yUprTKui/" target="_blank" aria-label="Facebook">
+                <!-- SVG Professional Facebook Icon -->
+                <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+            </a>
+            <a href="https://maps.app.goo.gl/ztppnA5F1KzEDBJM6" target="_blank" aria-label="Google Maps Location">
+                <!-- SVG Google Maps Pin Icon -->
+                <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12 0C7.31 0 3.5 3.81 3.5 8.5c0 5.42 7.74 14.21 8.1 14.61.19.21.5.21.69 0 .36-.4 8.21-9.19 8.21-14.61C20.5 3.81 16.69 0 12 0zm0 11.5c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 صيدليات يونس — صحتك أولويتنا دائمًا</p>
+        <a href="#hero">⬆️ للأعلى</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
